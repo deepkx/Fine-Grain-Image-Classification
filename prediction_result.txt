@@ -1,0 +1,2 @@
+Species predicted by INTR: Painted Bunting
+Predicted class index: 15
