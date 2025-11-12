@@ -96,20 +96,5 @@ To prepare INTR for training, use the pretrained model [DETR-R50](https://github
 ```sh
 CUDA_VISIBLE_DEVICES=0,1,2,3 python -m torch.distributed.launch --nproc_per_node=4 --master_port 12345 --use_env main.py --finetune <path/to/detr-r50-e632da11.pth> --dataset_path <path/to/datasets> --dataset_name <dataset_name> --num_queries <num_of_classes>
 ```
-## Acknowledgment
-Our model is inspired by the DEtection TRansformer [(DETR)](https://github.com/facebookresearch/detr) method.
 
-We thank the authors of DETR for doing such great work.
-
-## Bibtext [![Paper](https://img.shields.io/badge/Paper-10.48550%2FarXiv.2311.04157-blue)](https://doi.org/10.48550/arXiv.2311.04157)
-If you find our work helpful for your research, please consider citing the BibTeX entry.
-
-```sh
-@inproceedings{paul2024simple,
-  title={A Simple Interpretable Transformer for Fine-Grained Image Classification and Analysis},
-  author={Paul, Dipanjyoti and Chowdhury, Arpita and Xiong, Xinqi and Chang, Feng-Ju and Carlyn, David and Stevens, Samuel and Provost, Kaiya and Karpatne, Anuj and Carstens, Bryan and Rubenstein, Daniel and Stewart, Charles and Berger-Wolf, Tanya and Su, Yu and Chao, Wei-Lun},
-  booktitle={International Conference on Learning Representations},
-  year={2024}
-}
-```
 
